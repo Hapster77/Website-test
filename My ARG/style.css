@@ -1,0 +1,50 @@
+/* Page setup */
+body {
+  background: rgb(48, 36, 207);
+  color: white;
+  font-family: monospace;
+  text-align: center;
+  margin-top: 80px;
+}
+
+/* This is the sprite container */
+.input-wrapper {
+  width: 260px;
+  height: 56px;
+
+  /* YOUR SPRITE IMAGE */
+  background-image: url("assets/password_box.png");
+  background-size: cover;
+
+  /* Keeps pixel art crisp */
+  image-rendering: pixelated;
+
+  /* Centers the input inside */
+  padding: 10px;
+  margin: auto;
+}
+
+/* This is the REAL password input */
+#pwd {
+  width: 100%;
+  height: 100%;
+
+  /* Make it invisible */
+  background: transparent;
+  border: none;
+  outline: none;
+
+  /* Text appearance */
+  color: white;
+  font-size: 20px;
+  font-family: monospace;
+
+  /* Cursor color */
+  caret-color: rgb(187, 16, 96);
+}
+
+/* Error message */
+#error {
+  color: red;
+  margin-top: 10px;
+}
