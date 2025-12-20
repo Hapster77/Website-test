@@ -1,39 +1,34 @@
-const dialogue = [
-  "Hello.",
-  "You found this place.",
-  "That was not an accident.",
-  "Keep clicking.",
-  "Goodbye."
-];
+body {
+  margin: 0;
+  background: black;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  font-family: monospace;
+}
 
-const finalLink = "https://example.com";
+/* Dialogue box */
+#dialogue-box {
+  position: absolute;
 
-let index = 0;
-const box = document.getElementById("dialogue-box");
+  /* Size rules (bigger + readable, but controlled) */
+  min-width: 260px;
+  max-width: 500px;
 
-box.addEventListener("click", () => {
-  index++;
+  /* Appearance */
+  background: rgba(0, 0, 0, 0.8);
+  color: white;
+  border: 1px solid white;
+  padding: 14px;
 
-  if (index >= dialogue.length) {
-    window.location.href = finalLink;
-    return;
-  }
+  /* Text */
+  font-size: 18px;
+  line-height: 1.4;
 
-  box.style.opacity = 0;
+  /* Interaction */
+  cursor: pointer;
+  user-select: none;
 
-  setTimeout(() => {
-    box.textContent = dialogue[index];
-    box.style.maxWidth = `${200 + Math.random() * 200}px`;
-    moveBox();
-    box.style.opacity = 1;
-  }, 200);
-});
-
-function moveBox() {
-  const boxRect = box.getBoundingClientRect();
-  const maxX = window.innerWidth - boxRect.width;
-  const maxY = window.innerHeight - boxRect.height;
-
-  box.style.left = `${Math.random() * maxX}px`;
-  box.style.top = `${Math.random() * maxY}px`;
+  /* ARG polish */
+  transition: opacity 0.3s;
 }
