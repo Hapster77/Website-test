@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  background: black;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  font-family: monospace;
+}
+
+#dialogue-box {
+  position: absolute;
+  max-width: 300px;
+  background: rgba(0,0,0,0.8);
+  color: white;
+  border: 1px solid white;
+  padding: 12px;
+  cursor: pointer;
+  user-select: none;
+
+  transition: opacity 0.3s;
+}
