@@ -12,8 +12,8 @@ body {
   position: absolute;
 
   /* Size rules (bigger + readable, but controlled) */
-  min-width: 260px;
-  max-width: 500px;
+  min-width: 277px;
+  max-width: 600px;
 
   /* Appearance */
   background: rgba(0, 0, 0, 0.8);

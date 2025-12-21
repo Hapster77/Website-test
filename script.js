@@ -8,7 +8,7 @@ const dialogue = [
 ];
 
 // --- FINAL REDIRECT ---
-const finalLink = "https://example.com"; // change this
+const finalLink = "https://hapster77.github.io/ARG-2/ "; // change this
 
 // --- STATE ---
 let index = 0;
