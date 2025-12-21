@@ -8,7 +8,7 @@ const dialogue = [
 ];
 
 // --- FINAL REDIRECT ---
-const finalLink = "https://hapster77.github.io/ARG-2/ "; // change this
+const finalLink = "https://www.instagram.com"; // change this
 
 // --- STATE ---
 let index = 0;
@@ -87,4 +87,5 @@ function centerBox() {
   box.style.left = `${(window.innerWidth - boxRect.width) / 2}px`;
   box.style.top = `${(window.innerHeight - boxRect.height) / 2}px`;
 }
+
 
