@@ -7,6 +7,11 @@ const dialogue = [
   "Goodbye."
 ];
 
+const typeSound = document.getElementById("typeSound");
+const bgm = document.getElementById("bgm");
+
+let musicStarted = false;
+
 // --- FINAL REDIRECT ---
 const finalLink = "https://hapster77.github.io/ARG-2/"; // change this
 
@@ -21,6 +26,12 @@ const box = document.getElementById("dialogue-box");
 centerBox();
 
 // --- CLICK HANDLER ---
+if (!musicStarted) {
+  bgm.volume = 0.5;
+  bgm.play().catch(() => {});
+  musicStarted = true;
+}
+
 box.addEventListener("click", () => {
   if (typing) return;
 
@@ -57,6 +68,16 @@ function typeText(element, text, speed = 40) {
 
   const interval = setInterval(() => {
     element.textContent += text[i];
+
+    // play typing sound
+    typeSound.currentTime = 0;
+    typeSound.play().catch(() => {});
+if (text[i] !== " ") {
+  typeSound.currentTime = 0;
+  typeSound.play().catch(() => {});
+}
+typeSound.volume = 0.3;
+
     i++;
 
     if (i >= text.length) {
@@ -65,6 +86,7 @@ function typeText(element, text, speed = 40) {
     }
   }, speed);
 }
+
 
 // --- MOVE TO SAFE RANDOM POSITION ---
 function moveBox() {
