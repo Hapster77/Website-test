@@ -9,8 +9,8 @@ const dialogue = [
 
 const typeSound = document.getElementById("typeSound");
 const bgm = document.getElementById("bgm");
-
 let musicStarted = false;
+
 
 // --- FINAL REDIRECT ---
 const finalLink = "https://hapster77.github.io/ARG-2/"; // change this
@@ -26,11 +26,6 @@ const box = document.getElementById("dialogue-box");
 centerBox();
 
 // --- CLICK HANDLER ---
-if (!musicStarted) {
-  bgm.volume = 0.5;
-  bgm.play().catch(() => {});
-  musicStarted = true;
-}
 
 box.addEventListener("click", () => {
   if (typing) return;
@@ -111,4 +106,11 @@ function centerBox() {
 }
 
 
+document.addEventListener("click", () => {
+  if (!musicStarted) {
+    bgm.volume = 0.5;
+    bgm.play().catch(() => {});
+    musicStarted = true;
+  }
+});
 
