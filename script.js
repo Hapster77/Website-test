@@ -8,7 +8,7 @@ const dialogue = [
   "Unfortunately, not everything can become clear right away", 
   "All I need, is your interest", 
   "Interest. Persistence. And your time", 
-  "My only friend once told me that there is beuty in everything", 
+  "My only friend once told me that there is beauty in everything", 
   "Please try to find beauty in this place, and this puzzle",
   "I will see you soon."
 ];
