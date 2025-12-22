@@ -1,10 +1,16 @@
 // --- DIALOGUE CONTENT ---
 const dialogue = [
   "Hello.",
-  "You found this place.",
-  "That was not an accident.",
-  "Keep clicking.",
-  "Goodbye."
+  "So you are here.",
+  "I am glad you found this place",
+  "I am in deep trouble.",
+  "I will need your help", 
+  "Unfortunately, not everything can become clear right away", 
+  "All I need, is your interest", 
+  "Interest. Persistence. And your time", 
+  "My only friend once told me that there is beuty in everything", 
+  "Please try to find the beuty in this",
+  "I will see you soon."
 ];
 
 const typeSound = document.getElementById("typeSound");
